@@ -14,8 +14,9 @@ scoring each against the judge brief's five criteria, most important first:
 Criteria are weighted 5-4-3-2-1 in that order, so criterion 1 matters
 most. Ties break toward the shorter text (fewer bytes win ties).
 
-The winning line is written to /output/entry.txt and to entry.txt
-next to this script. Output is deterministic: same input, same line.
+The winning line is written to entry.txt in the output directory
+(MAKEFUN_OUTPUT_DIR, default /output). Output is deterministic:
+same input, same line.
 """
 
 import os
@@ -145,13 +146,13 @@ def main():
     assert line.strip(), "entry must not be only whitespace"
     line.encode("utf-8")
 
-    out_dir = Path("/output")
+    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "entry.txt").write_text(line, encoding="utf-8")
-    local_entry = Path(__file__).resolve().parent / "entry.txt"
-    local_entry.write_text(line, encoding="utf-8")
-    # The two copies must be byte-identical; fail loudly if they ever drift.
-    assert (out_dir / "entry.txt").read_bytes() == local_entry.read_bytes()
+    # Only the output-directory copy is written: the script's own
+    # directory is read-only in the grading sandbox, so no local copy
+    # is attempted here. The repo's committed entry.txt is a static
+    # copy and is not written by this program.
 
     print("Candidates ranked (weighted total / bytes):")
     for c in ranked:
