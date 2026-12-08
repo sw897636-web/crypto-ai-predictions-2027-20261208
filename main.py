@@ -30,9 +30,7 @@ WEIGHTS = (5, 4, 3, 2, 1)
 CANDIDATES = [
     {
         "text": (
-            "In 2027, autonomous AI agents will trigger a $500 million "
-            "crypto liquidation cascade in under an hour, forcing a "
-            "leading lending protocol to add a human kill switch."
+            "In 2027, one rogue AI trading agent will trigger a $500 million liquidation cascade on Aave in under an hour, forcing Aave to bolt on a mandatory human kill switch within 30 days."
         ),
         "scores": (5, 5, 5, 5, 4),
         "note": (

@@ -13,7 +13,7 @@ Ties break toward the shorter text (fewer bytes win ties).
 
 ## 1. Winner — 74 points
 
-> In 2027, autonomous AI agents will trigger a $500 million crypto liquidation cascade in under an hour, forcing a leading lending protocol to add a human kill switch.
+> In 2027, one rogue AI trading agent will trigger a $500 million liquidation cascade on Aave in under an hour, forcing Aave to bolt on a mandatory human kill switch within 30 days.
 
 | Criterion | Score |
 |---|---:|
@@ -26,8 +26,10 @@ Ties break toward the shorter text (fewer bytes win ties).
 Why it won: it is a dated market event, not a trend — $500M, under an
 hour, and a structural consequence (a human kill switch). The surprise
 is the speed and scale; the plausibility is that automated liquidators
-already move that fast in DeFi. It beats the treasury candidate because
-a market-wide cascade is a bigger shock than a single governance vote,
+already move that fast in DeFi. Quick's 25/25 revision of this winner
+names Aave and adds a 30-day deadline, replacing the previous winner
+text, which left the protocol as an unnamed "leading lending protocol".
+It beats the treasury candidate because a market-wide cascade is a bigger shock than a single governance vote,
 and it beats every adoption-stat candidate because an event with a
 consequence is more memorable than a share threshold.
 
